@@ -466,7 +466,7 @@ def send_media_key(key):
 # ============================================================
 
 root = tk.Tk()
-root.title("Launcher Ultra Dark")
+root.title("Salve")
 root.geometry("1200x700")
 
 try:
